@@ -1,10 +1,12 @@
 import os
 import time
 import faiss
+from dotenv import load_dotenv
 from sentence_transformers import SentenceTransformer
 from google import genai
 from google.genai import errors
 
+load_dotenv()
 
 with open("documents/company_policy.txt", "r", encoding="utf-8") as file:
     text = file.read()
